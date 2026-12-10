@@ -69,12 +69,12 @@
     "vendor": "Deepgram",
     "model": "nova-3-general",
     "transcripts": "100.0%",
-    "perfect": "79.2%",
-    "wer_mean": "1.35%",
-    "pooled_wer": "1.35%",
-    "ttfs_median": "289ms",
-    "ttfs_p95": "371ms",
-    "ttfs_p99": "420ms"
+    "perfect": "80.9%",
+    "wer_mean": "1.27%",
+    "pooled_wer": "1.23%",
+    "ttfs_median": "284ms",
+    "ttfs_p95": "350ms",
+    "ttfs_p99": "364ms"
   },
   {
     "vendor": "ElevenLabs",
