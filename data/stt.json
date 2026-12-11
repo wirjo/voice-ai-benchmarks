@@ -110,6 +110,17 @@
     "ttfs_p99": "1246ms"
   },
   {
+    "vendor": "Google",
+    "model": "Gemini Transcribe Live 1",
+    "transcripts": "99.8%",
+    "perfect": "93.6%",
+    "wer_mean": "0.51%",
+    "pooled_wer": "0.35%",
+    "ttfs_median": "425ms",
+    "ttfs_p95": "506ms",
+    "ttfs_p99": "562ms"
+  },
+  {
     "vendor": "Gradium",
     "model": "default",
     "transcripts": "99.8%",
